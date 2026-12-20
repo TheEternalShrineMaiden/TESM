@@ -1,0 +1,420 @@
+{
+    "0": {
+        "60_0": {
+            "lines": [
+                "It's very nice to have carpet here!"
+            ]
+        },
+        "61_0": {
+            "lines": [
+                "But it's still foggy."
+            ]
+        },
+        "101_0": {
+            "lines": [
+                "Look at you, acting all tall. Red and white."
+            ]
+        },
+        "102_h1_0": {
+            "lines": [
+                "Seven-Colored Puppeteer",
+                "Alice Margatroid"
+            ]
+        },
+        "102_0": {
+            "lines": [
+                "Oh, my didn't you come out of nowhere again(again)."
+            ]
+        },
+        "103_0": {
+            "lines": [
+                "Nowhere, do you think I don't you know where you are."
+            ]
+        },
+        "104_0": {
+            "lines": [
+                "Well I do, so move weirdo."
+            ]
+        },
+        "105_0": {
+            "lines": [
+                "ah?"
+            ]
+        },
+        "106_0": {
+            "lines": [
+                "Are you listening?",
+				"I'm so cold and I want to be warm now!"
+            ]
+        },
+        "107_0": {
+            "lines": [
+                "Don't you remember me?",
+                "Well, either way is fine though."
+            ]
+        },
+        "108_0": {
+            "lines": [
+                "Setting that aside,",
+                "what did you mean by \"level of spring\"?"
+            ]
+        },
+        "109_0": {
+            "lines": [
+                "I was referring to the springtime in your head."
+            ]
+        },
+        "110_0": {
+            "lines": [
+                "I hope mine's not too high."
+            ]
+        },
+        "111_0": {
+            "lines": [
+                "Still, why has this winter lasted so long?"
+            ]
+        },
+        "112_0": {
+            "lines": [
+                "There's someone who's gathering the spring."
+            ]
+        },
+        "113_0": {
+            "lines": [
+                "And you have nothing to do with it?"
+            ]
+        },
+        "114_0": {
+            "lines": [
+                "Of course not."
+            ]
+        },
+        "115_0": {
+            "lines": [
+                "Bye."
+            ]
+        },
+        "116_0": {
+            "lines": [
+                "Hey!"
+            ]
+        },
+        "117_0": {
+            "lines": [
+                "We've only just met after so long, old friend.",
+                "Have you only brought me your life as a gift?"
+            ]
+        },
+        "118_0": {
+            "lines": [
+                "And why am I being called \"old friend\"",
+                "by this seven-colored magical moron?"
+            ]
+        },
+        "119_0": {
+            "lines": [
+                "After all, shrine maidens are two colors."
+            ]
+        },
+        "120_0": {
+            "lines": [
+                "Your power is only 28.5714 ",
+                "percent as powerful as mine."
+            ]
+        }
+    },
+    "1": {
+        "60_0": {
+            "lines": [
+                "By \"spring,\""
+            ]
+        },
+        "61_0": {
+            "lines": [
+                "Were you referring to these cherry petals?"
+            ]
+        },
+        "62_0": {
+            "lines": [
+                "You were gathering them without knowing that?"
+            ]
+        },
+        "63_0": {
+            "lines": [
+                "No, I mean, uh... yes."
+            ]
+        }
+    },
+    "10": {
+        "60_0": {
+            "lines": [
+                "It's..."
+            ]
+        },
+        "61_0": {
+            "lines": [
+                "...rather nice out tonight."
+            ]
+        },
+        "101_0": {
+            "lines": [
+                "<i$This> bitter evening? Nice?"
+            ]
+        },
+        "102_h1_0": {
+            "lines": [
+                "Seven-Colored Puppeteer",
+                "Alice Margatroid"
+            ]
+        },
+        "102_0": {
+            "lines": [
+                "Yeah, it’s nice!"
+            ]
+        },
+        "103_0": {
+            "lines": [
+                "You must be a wild mage, then."
+            ]
+        },
+        "104_0": {
+            "lines": [
+                "Is that better than a greenhouse mage?"
+            ]
+        },
+        "105_0": {
+            "lines": [
+                "I'm more of a city mage."
+            ]
+        },
+        "106_0": {
+            "lines": [
+                "Oh? Then welcome to the frontier."
+            ]
+        },
+        "107_0": {
+            "lines": [
+                "Springtime's awfully cold out in the sticks,",
+                "isn't it..."
+            ]
+        },
+        "108_0": {
+            "lines": [
+                "And who's fault is it that we're havin'",
+                "a snowstorm like this in spring, anyway?"
+            ]
+        },
+        "109_0": {
+            "lines": [
+                "Not mine, if that's what you're implying."
+            ]
+        },
+        "110_0": {
+            "lines": [
+                "Really."
+            ]
+        },
+        "111_0": {
+            "lines": [
+                "Still, seems like you'd at least have",
+                "a bit of spring on ya."
+            ]
+        },
+        "112_0": {
+            "lines": [
+                "Then why don't I at least take",
+                "your bit of spring as well?"
+            ]
+        }
+    },
+    "11": {
+        "60_0": {
+            "lines": [
+                "Has winter always been this hectic?"
+            ]
+        },
+        "61_0": {
+            "lines": [
+                "Normal humans aren't out and about",
+                "very much when it's this cold."
+            ]
+        },
+        "62_0": {
+            "lines": [
+                "I'm not your normal human, ",
+                "I'll have you know."
+            ]
+        },
+        "63_0": {
+            "lines": [
+                "Are you an abnormal human?"
+            ]
+        },
+        "64_0": {
+            "lines": [
+                "I’m anything but an ordinary human!!"
+            ]
+        }
+    },
+    "20": {
+        "60_0": {
+            "lines": [
+                "It feels like I'm just wasting my time here.",
+                "I wonder..."
+            ]
+        },
+        "61_0": {
+            "lines": [
+                "I wonder if Lady Remilia will be okay while I'm gone?"
+            ]
+        },
+        "101_0": {
+            "lines": [
+                "You’re worrying about your boss?",
+                "Shouldn’t you be more scared for yourself?"
+            ]
+        },
+        "102_h1_0": {
+            "lines": [
+                "Seven-Colored Puppeteer",
+                "Alice Margatroid"
+            ]
+        },
+        "102_0": {
+            "lines": [
+                "Ahh yes, I'm scared.",
+                "For myself."
+            ]
+        },
+        "103_0": {
+            "lines": [
+                "So, why are you scared?",
+                "For yourself."
+            ]
+        },
+        "104_0": {
+            "lines": [
+                "I only packed three pairs of clothes.",
+                "(For myself)"
+            ]
+        },
+        "106_0": {
+            "lines": [
+                "Only bringing a change of clothes, she says!"
+            ]
+        },
+        "107_0": {
+            "lines": [
+                "Well, that, and some extra knives."
+            ]
+        },
+        "108_0": {
+            "lines": [
+                "Only bringing a change of KNIVES, she says!!"
+            ]
+        },
+        "109_0": {
+            "lines": [
+                "Sounds like you don't have much to worry about.",
+                "Must be nice."
+            ]
+        },
+        "110_0": {
+            "lines": [
+                "HEY!"
+            ]
+        },
+        "111_0": {
+            "lines": [
+                "It's not that I don't have much to worry about!",
+                "I have NOTHING to worry about!!"
+            ]
+        },
+        "112_0": {
+            "lines": [
+                "Well, if you're so sure about that."
+            ]
+        },
+        "113_0": {
+            "lines": [
+                "You, the girl without a care in her heart..."
+            ]
+        },
+        "114_0": {
+            "lines": [
+                "Yeah?"
+            ]
+        },
+        "115_0": {
+            "lines": [
+                "Tell me... Who tore spring away from this land?",
+                "Who trapped us within this endless winter?"
+            ]
+        },
+        "117_0": {
+            "lines": [
+                "Actually, I may have heard something about that..."
+            ]
+        },
+        "118_0": {
+            "lines": [
+                "What is it? Where are they?"
+            ]
+        },
+        "119_0": {
+            "lines": [
+                "I don't concern myself with trivial matters like that."
+            ]
+        },
+        "120_0": {
+            "lines": [
+                "This is not trivial!"
+            ]
+        }
+    },
+    "21": {
+        "60_0": {
+            "lines": [
+                "Okay, that’s enough—",
+                "Who the hell is behind all this?"
+            ]
+        },
+        "61_0": {
+            "lines": [
+                "Downwind, you will find a desolate Shinto shrine."
+            ]
+        },
+        "62_0": {
+            "lines": [
+                "You'll find a shrine maiden with ribbons resembling cherry petals.",
+                "I'm sure she's the one behind all this."
+            ]
+        },
+        "63_0": {
+            "lines": [
+                "Maybe, but I really doubt that."
+            ]
+        },
+        "64_0": {
+            "lines": [
+                "Well, jokes aside."
+            ]
+        },
+        "65_0": {
+            "lines": [
+                "Haven't you noticed?",
+                "That with each cherry petal you gather, Spring draws closer?"
+            ]
+        },
+        "66_0": {
+            "lines": [
+                "...It must be upwind then."
+            ]
+        },
+        "67_0": {
+            "lines": [
+                "I wasn't finished yet..."
+            ]
+        }
+    }
+}

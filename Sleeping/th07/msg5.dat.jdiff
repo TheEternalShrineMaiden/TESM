@@ -1,0 +1,638 @@
+{
+    "2": {
+        "40_0": {
+            "lines": [
+                "A human, I see."
+            ]
+        },
+        "120_0": {
+            "lines": [
+                "You're just what I need."
+            ]
+        },
+        "210_0": {
+            "lines": [
+                "I'll be taking it all..."
+            ]
+        },
+        "300_0": {
+            "lines": [
+                "Every last bit of your spring!"
+            ]
+        }
+    },
+    "0": {
+        "60_0": {
+            "lines": [
+                "This ominous feeling..."
+            ]
+        },
+        "61_0": {
+            "lines": [
+                "Doesn't make me happy at all."
+            ]
+        },
+        "101_0": {
+            "lines": [
+                "So this is what all the commotion was about..."
+            ]
+        },
+        "102_h1_0": {
+            "lines": [
+                "The Half-Phantom Gardener",
+                "Youmu Konpaku"
+            ]
+        },
+        "102_0": {
+            "lines": [
+                "You're a <i$living> human."
+            ]
+        },
+        "103_0": {
+            "lines": [
+                "...Don't tell me, this place is..."
+            ]
+        },
+        "105_0": {
+            "lines": [
+                "This is the place where the used-to-be-living reside."
+            ]
+        },
+        "106_0": {
+            "lines": [
+                "The world of the dead?",
+                "I see, I was invited somehow."
+            ]
+        },
+        "108_0": {
+            "lines": [
+                "You have not yet been invited."
+            ]
+        },
+        "109_0": {
+            "lines": [
+                "In any case..."
+            ]
+        },
+        "110_0": {
+            "lines": [
+                "How can a normal person enter the world of the dead so easily?",
+                "That's just too dangerous."
+            ]
+        },
+        "111_0": {
+            "lines": [
+                "You broke the barrier on your way here,",
+                "didn't you!?"
+            ]
+        },
+        "112_0": {
+            "lines": [
+                "That one opened right up."
+            ]
+        },
+        "113_0": {
+            "lines": [
+                "That barrier was a \"DO NOT ENTER\" sign..."
+            ]
+        },
+        "114_0": {
+            "lines": [
+                "You're like a kid climbing a pole that says",
+                "\"DANGER: DO NOT CLIMB.\""
+            ]
+        },
+        "115_0": {
+            "lines": [
+                "Selfishly tearing it, then saying ",
+                "\"That's just too dangerous\"? Nonsense."
+            ]
+        },
+        "116_0": {
+            "lines": [
+                "You're quite a talkative phantom."
+            ]
+        },
+        "117_0": {
+            "lines": [
+                "I'm half non-phantom!"
+            ]
+        },
+        "118_0": {
+            "lines": [
+                "That's what you corrected?"
+            ]
+        },
+        "119_0": {
+            "lines": [
+                "More to the point, with just the slightest bit more",
+                "spring..."
+            ]
+        },
+        "120_0": {
+            "lines": [
+                "Our Saigyou Ayakashi will fully blossom."
+            ]
+        },
+        "121_0": {
+            "lines": [
+                "That trace of spring you brought here..."
+            ]
+        },
+        "122_0": {
+            "lines": [
+                "...will be the final touch, so to speak."
+            ]
+        },
+        "123_0": {
+            "lines": [
+                "You're quite a talkative half-phantom."
+            ]
+        },
+        "124_0": {
+            "lines": [
+                "Were you listening?"
+            ]
+        },
+        "125_0": {
+            "lines": [
+                "I'm going to cut you down here and you'll meet your end."
+            ]
+        },
+        "126_0": {
+            "lines": [
+                "If I die in the world of the dead,",
+                "would I still be sent to the world of the dead?"
+            ]
+        },
+        "127_0": {
+            "lines": [
+                "You will be sent to hell."
+            ]
+        },
+        "128_0": {
+            "lines": [
+                "Oh, so this place isn't hell is it?"
+            ]
+        },
+        "129_0": {
+            "lines": [
+                "The things that cannot be cut by my Roukanken, ",
+                "forged by youkai..."
+            ]
+        },
+        "130_0": {
+            "lines": [
+                "Are next to none!"
+            ]
+        }
+    },
+    "1": {
+        "60_0": {
+            "lines": [
+                "There's enough spring here already."
+            ]
+        },
+        "61_0": {
+            "lines": [
+                "What are you trying to do?"
+            ]
+        },
+        "62_0": {
+            "lines": [
+                "The young mistress would like to see ",
+                "perfect cherry blossoms this year."
+            ]
+        },
+        "63_0": {
+            "lines": [
+                "This level of spring is not enough for ",
+                "the Saigyou Ayakashi to bloom fully..."
+            ]
+        },
+        "64_0": {
+            "lines": [
+                "And is full bloom... a good thing?"
+            ]
+        }
+    },
+    "12": {
+        "40_0": {
+            "lines": [
+                "A human, I see."
+            ]
+        },
+        "120_0": {
+            "lines": [
+                "You're just what I need."
+            ]
+        },
+        "210_0": {
+            "lines": [
+                "I'll be taking it all..."
+            ]
+        },
+        "300_0": {
+            "lines": [
+                "Every last bit of your spring!"
+            ]
+        }
+    },
+    "10": {
+        "60_0": {
+            "lines": [
+                "Ahh, it's gettin' a lot warmer."
+            ]
+        },
+        "100_0": {
+            "lines": [
+                "So this is what all the commotion was about..."
+            ]
+        },
+        "101_h1_0": {
+            "lines": [
+                "The Half-Phantom Gardener",
+                "Youmu Konpaku"
+            ]
+        },
+        "101_0": {
+            "lines": [
+                "You're a <i$living> human."
+            ]
+        },
+        "102_0": {
+            "lines": [
+                "There wouldn't be a commotion if I were a corpse?"
+            ]
+        },
+        "103_0": {
+            "lines": [
+                "No, not at all."
+            ]
+        },
+        "104_0": {
+            "lines": [
+                "A human arriving at Hakugyokurou..."
+            ]
+        },
+        "105_0": {
+            "lines": [
+                "Should mean death in and of itself."
+            ]
+        },
+        "106_0": {
+            "lines": [
+                "Pretty sure I'm alive."
+            ]
+        },
+        "107_0": {
+            "lines": [
+                "And yet you went beyond that barrier by choice."
+            ]
+        },
+        "108_0": {
+            "lines": [
+                "With foolishness like that, of course",
+                "the spirits would cause a commotion."
+            ]
+        },
+        "109_0": {
+            "lines": [
+                "Say, this place is sure nice 'n warm."
+            ]
+        },
+        "110_0": {
+            "lines": [
+                "Well, I should hope so. The essence of ",
+                "Gensokyo's spring has been gathered here."
+            ]
+        },
+        "111_0": {
+            "lines": [
+                "Ordinary cherry trees are in a bloom beyond compare!"
+            ]
+        },
+        "112_0": {
+            "lines": [
+                "Corpses havin' a fancy flower viewing.",
+                "Ain't that elegant."
+            ]
+        },
+        "113_0": {
+            "lines": [
+                "Yet even this is not enough to bring",
+                "the Saigyou Ayakashi to full bloom..."
+            ]
+        },
+        "114_0": {
+            "lines": [
+                "The Saigyou Ayakashi?"
+            ]
+        },
+        "115_0": {
+            "lines": [
+                "The youkai cherry blossom, our pride and joy."
+            ]
+        },
+        "116_0": {
+            "lines": [
+                "Well now you've got me curious."
+            ]
+        },
+        "117_0": {
+            "lines": [
+                "More to the point, with just the slightest bit more",
+                "spring, even our Saigyou Ayakashi will fully blossom."
+            ]
+        },
+        "118_0": {
+            "lines": [
+                "That trace of spring you brought here..."
+            ]
+        },
+        "119_0": {
+            "lines": [
+                "...will be the final touch, so to speak."
+            ]
+        },
+        "120_0": {
+            "lines": [
+                "After the trouble I went through gatherin' all this?",
+                "Don't think I'll be handin' it over that easily!"
+            ]
+        },
+        "121_0": {
+            "lines": [
+                "All we need is that final touch!"
+            ]
+        },
+        "122_0": {
+            "lines": [
+                "I have a better idea. I think I'm just gonna",
+                "take all the spring you've gathered..."
+            ]
+        },
+        "123_0": {
+            "lines": [
+                "...And make that youkai cherry blossom bloom myself."
+            ]
+        },
+        "124_0": {
+            "lines": [
+                "I won't be handing over <i$any> spring I've gathered."
+            ]
+        },
+        "125_0": {
+            "lines": [
+                "Me neither."
+            ]
+        },
+        "126_0": {
+            "lines": [
+                "The things that cannot be cut by my Roukanken, ",
+                "forged by youkai..."
+            ]
+        },
+        "127_0": {
+            "lines": [
+                "Are just about none!"
+            ]
+        }
+    },
+    "11": {
+        "60_0": {
+            "lines": [
+                "Now then, why don't I have you show",
+                "me the way to that youkai tree?"
+            ]
+        },
+        "61_0": {
+            "lines": [
+                "Well... As long as the Saigyou Ayakashi ",
+                "is brought to full bloom..."
+            ]
+        },
+        "62_0": {
+            "lines": [
+                "I can't say I'm happy about it, though."
+            ]
+        },
+        "63_0": {
+            "lines": [
+                "Who said I was gonna bloom the Saigyou Ayakashi?"
+            ]
+        },
+        "64_0": {
+            "lines": [
+                "I just wanna go flower-viewin'."
+            ]
+        }
+    },
+    "22": {
+        "40_0": {
+            "lines": [
+                "You’re a human, right?"
+            ]
+        },
+        "120_0": {
+            "lines": [
+                "You're just what I need."
+            ]
+        },
+        "210_0": {
+            "lines": [
+                "What remains of the Spring you hold so dear..."
+            ]
+        },
+        "300_0": {
+            "lines": [
+                "I'll make sure there’s nothing left!"
+            ]
+        }
+    },
+    "20": {
+        "60_0": {
+            "lines": [
+                "Show yourself."
+            ]
+        },
+        "100_0": {
+            "lines": [
+                "So this is what all the commotion was about..."
+            ]
+        },
+        "101_h1_0": {
+            "lines": [
+                "Half-Phantom, Half-Gardener",
+                "Youmu Konpaku - The Twin-Souled Spirit -"
+            ]
+        },
+        "101_0": {
+            "lines": [
+                "You're a <i$living> human."
+            ]
+        },
+        "102_0": {
+            "lines": [
+                "Finally, I've reached the source."
+            ]
+        },
+        "103_0": {
+            "lines": [
+                "It took me a whole day to get here."
+            ]
+        },
+        "104_0": {
+            "lines": [
+                "In coming here,",
+                "you have exercised great composure."
+            ]
+        },
+        "105_0": {
+            "lines": [
+                "This is Hakugyokurou.",
+                "The shrine where poets go when they die.\u0014NOTE: Named for “White Jade Tower,” a celestial palace from Tang Dynasty (618 - 907) legend, where literati go after death."
+            ]
+        },
+        "106_0": {
+            "lines": [
+                "The deceased live on in this place."
+            ]
+        },
+        "107_0": {
+            "lines": [
+                "Acting on the common sense of",
+                "the living will land you in a mess."
+            ]
+        },
+        "109_0": {
+            "lines": [
+                "We have a saying.",
+                "“The dead tell no tales.”"
+            ]
+        },
+        "110_0": {
+            "lines": [
+                "Now, return the Spring you stole."
+            ]
+        },
+        "111_0": {
+            "lines": [
+                "I need just a little more!"
+            ]
+        },
+        "112_0": {
+            "lines": [
+                "What you have is already too much."
+            ]
+        },
+        "113_0": {
+            "lines": [
+                "With just a little more,",
+                "the Saigyou Ayakashi tree will fully bloom."
+            ]
+        },
+        "114_0": {
+            "lines": [
+                "That could never happen with an ordinary Spring."
+            ]
+        },
+        "115_0": {
+            "lines": [
+                "I don’t think I could care less."
+            ]
+        },
+        "116_0": {
+            "lines": [
+                "The trace of Spring you brought here could",
+                "bring the Saigyou Ayakashi to full bloom."
+            ]
+        },
+        "117_0": {
+            "lines": [
+                "Are you even listening to me?"
+            ]
+        },
+        "118_0": {
+            "lines": [
+                "I've traveled through that cold only to find",
+                "such a selfish idea."
+            ]
+        },
+        "119_0": {
+            "lines": [
+                "But it's warm here isn't it?"
+            ]
+        },
+        "120_0": {
+            "lines": [
+                "That's enough already."
+            ]
+        },
+        "121_0": {
+            "lines": [
+                "Again, the dead tell no tales."
+            ]
+        },
+        "122_0": {
+            "lines": [
+                "Yes, you’ve already said that."
+            ]
+        },
+        "123_0": {
+            "lines": [
+                "I will consume the warmth of your Spring."
+            ]
+        },
+        "124_0": {
+            "lines": [
+                "I wonder if my knives can cut even phantoms?"
+            ]
+        },
+        "125_0": {
+            "lines": [
+                "Meet my Roukanken, forged by yokai.",
+                "The things that cannot be cut by my blade..."
+            ]
+        },
+        "126_0": {
+            "lines": [
+                "Are very few!"
+            ]
+        }
+    },
+    "21": {
+        "60_0": {
+            "lines": [
+                "Oh good, looks like my knives do work on ghosts."
+            ]
+        },
+        "120_0": {
+            "lines": [
+                "Maybe because they're made of silver?"
+            ]
+        },
+        "121_0": {
+            "lines": [
+                "I'm only half phantom, you know."
+            ]
+        },
+        "122_0": {
+            "lines": [
+                "But Mistress Saigyouji is fully spirit-bodied."
+            ]
+        },
+        "123_0": {
+            "lines": [
+                "Do you expect to be a challenge",
+                "using those trinkets for weapons?"
+            ]
+        },
+        "124_0": {
+            "lines": [
+                "Wait, why are we already talking",
+                "about that battle?"
+            ]
+        }
+    }
+}

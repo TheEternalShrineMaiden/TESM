@@ -1,0 +1,150 @@
+{
+    "8": {
+        "lines": [
+            "　　This is the Hakurei Shrine, located at the edge of Gensokyo.",
+            "　　Upon her returning, the shrine's maiden began to prepare for a",
+            "　　flower viewing feast as though nothing had happened."
+        ]
+    },
+    "13": {
+        "lines": [
+            "　　Indeed, the cherry trees in the backyard had fully blossomed",
+            "　　as though nothing were out of the ordinary."
+        ]
+    },
+    "18": {
+        "lines": [
+            "<c$Reimu:$12345678> \"See very easy, take the picture.\""
+        ]
+    },
+    "22": {
+        "lines": [
+            "<c$Aya:$12345678> \"AYAYA!?",
+            "<c$$12345678\"> I thought I was being sneaky? How'd you seen me?\""
+        ]
+    },
+    "26": {
+        "lines": [
+            "<c$Reimu:$12345678> \"Oh you know,",
+            "<c$$12345678\"> Shrine Maiden stuff."
+        ]
+    },
+    "30": {
+        "lines": [
+            "<c$$12345678\"> Or things.\""
+        ]
+    },
+    "33": {
+        "lines": [
+            "<c$Aya:$12345678> \"If you say so?\""
+        ]
+    },
+    "37": {
+        "lines": [
+            "<c$Yuyuko:$12345678> \"Argh....I cannot stand anymore",
+            "<c$$12345678\"> Did you really need to go all out.\""
+        ]
+    },
+    "41": {
+        "lines": [
+            "<c$Reimu:$12345678> \"Erm....yeah? You used dangerous spell cards!\""
+        ]
+    },
+    "44": {
+        "lines": [
+            "<c$Yuyuko:$12345678> \"Not really, shrines do nothing to repel us.",
+            "<c$$12345678\"> Temples or churches are a different story...\""
+        ]
+    },
+    "48": {
+        "lines": [
+            "<c$Yuyuko:$12345678> \"Ugh...",
+            "<c$$12345678\"> I guess I was in the wrong there.\""
+        ]
+    },
+    "52": {
+        "lines": [
+            "<c$Reimu:$12345678> \"What even made you use such cards?\""
+        ]
+    },
+    "55": {
+        "lines": [
+            "<c$Aya:$12345678> \"Yeah! Those bullets nearly hit me, I'm out of the play area too.\""
+        ]
+    },
+    "59": {
+        "lines": [
+            "<c$Yuyuko:$12345678> \"Welllll.....\""
+        ]
+    },
+    "62": {
+        "lines": [
+            "<c$Reimu:$12345678> \"Please don't get close to me, I will hit you.\""
+        ]
+    },
+    "65": {
+        "lines": [
+            "<c$Reimu:$12345678> \"But out with it.\""
+        ]
+    },
+    "68": {
+        "lines": [
+            "<c$Yuyuko:$12345678> \"Hmmmmmm.\""
+        ]
+    },
+    "71": {
+        "lines": [
+            "<c$Reimu:$12345678> \"Her? *points at Yukari shaped gap*\""
+        ]
+    },
+    "74": {
+        "lines": [
+            "<c$Yuyuko:$12345678> \"ummm...maybe.\""
+        ]
+    },
+    "77": {
+        "lines": [
+            "<c$Yuyuko:$12345678> \"Hey, Yukari said it was ok,",
+            "<c$$12345678\"> Don't get sassy assy with me young lady,",
+            "<c$$12345678\"> take it up with Yukari.\""
+        ]
+    },
+    "81": {
+        "lines": [
+            "<c$Youmu:$12345678> \"Mistresssss...where are you!?\""
+        ]
+    },
+    "84": {
+        "lines": [
+            "<c$Reimu:$12345678> \"Oh Youmu is calling you, isn't that rare?\""
+        ]
+    },
+    "87": {
+        "lines": [
+            "<c$Yuyuko:$12345678> \"eh, maybe.\""
+        ]
+    },
+    "90": {
+        "lines": [
+            "<c$Reimu:$12345678> \"Sure...? I'll have a word with Yukari then!\""
+        ]
+    },
+    "93": {
+        "lines": [
+            "　　Then Reimu flew towards the convinent placed gap.",
+            "　　Was it watching?",
+            "　　Or maybe Yukari allowed it to stay open."
+        ]
+    },
+    "97": {
+        "lines": [
+            "　　Who knows.",
+			"<c$Yukari:$12345678> \"I do though~\""
+        ]
+    },
+    "101": {
+        "lines": [
+            "　　Ending No. 4"
+        ]
+    }
+}

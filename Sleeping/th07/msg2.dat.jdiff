@@ -1,0 +1,285 @@
+{
+    "0": {
+        "60_0": {
+            "lines": [
+                "Ah, nooo catsss...."
+            ]
+        },
+        "61_0": {
+            "lines": [
+                "Why are there still enemies here?"
+            ]
+        },
+        "101_0": {
+            "lines": [
+                "Ha, ha, ha! Stop right there!"
+            ]
+        },
+        "102_h1_0": {
+            "lines": [
+                "Black Cat of Ill Omen",
+                "Chen"
+            ]
+        },
+        "102_0": {
+            "lines": [
+                "Why? You are not protecting anything."
+            ]
+        },
+        "103_0": {
+            "lines": [
+                "Well Mayohiga, needs to be protected."
+            ]
+        },
+        "104_0": {
+            "lines": [
+                "From what? Dogs?"
+            ]
+        },
+        "105_0": {
+            "lines": [
+                "Meah you fool. Dogs aren't allowed here"
+            ]
+        },
+        "106_0": {
+            "lines": [
+                "Is that so."
+            ]
+        },
+        "107_0": {
+            "lines": [
+                "I doubt you would let me pass even aswell?"
+            ]
+        },
+        "108_0": {
+            "lines": [
+                "Since that hag calls me a dog at times."
+            ]
+        },
+        "109_0": {
+            "lines": [
+                "That's right."
+            ]
+        },
+        "110_0": {
+            "lines": [
+                "Then, I should punt you for even think about,",
+				"going against me."
+            ]
+        },
+        "111_0": {
+            "lines": [
+                "W-what?"
+            ]
+        },
+        "112_0": {
+            "lines": [
+                "I wouldn't like to be kicked,",
+                "but I woulnd't mind in kicking you back."
+            ]
+        },
+        "113_0": {
+            "lines": [
+                "How far can I kick you back home?"
+            ]
+        }
+    },
+    "1": {
+        "60_0": {
+            "lines": [
+                "WOW!"
+            ]
+        },
+        "60_1": {
+            "lines": [
+                "I can still kick far...was that a sparkle in the sky?"
+            ]
+        }
+    },
+    "10": {
+        "60_0": {
+            "lines": [
+                "Ugh, finally..."
+            ]
+        },
+        "61_0": {
+            "lines": [
+                "Seems like somethin' sorta human might live here."
+            ]
+        },
+        "62_0": {
+            "lines": [
+                "Like a cat, maybe. Or a dog. Or a fox."
+            ]
+        },
+        "102_0": {
+            "lines": [
+                "Did somebody say cat?"
+            ]
+        },
+        "103_h1_0": {
+            "lines": [
+                "Black Cat of Ill Omen",
+                "Chen"
+            ]
+        },
+        "103_0": {
+            "lines": [
+                "\"The nail that sticks out gets hammered down”.",
+                "Ever heard of it?"
+            ]
+        },
+        "104_0": {
+            "lines": [
+                "So, what do you want?"
+            ]
+        },
+        "105_0": {
+            "lines": [
+                "Nothin’ an animal would have."
+            ]
+        },
+        "106_0": {
+            "lines": [
+                "You've lost your way, haven't you?",
+                "That's what ending up at the Village of the Lost means."
+            ]
+        },
+        "107_0": {
+            "lines": [
+                "There wasn't a way to lose."
+            ]
+        },
+        "108_0": {
+            "lines": [
+                "Since visibility was so poor in that snowstorm,",
+                "and the wind was changing by the moment..."
+            ]
+        },
+        "109_0": {
+            "lines": [
+                "Oh, the wind was changin'?",
+                "Figures."
+            ]
+        },
+        "110_0": {
+            "lines": [
+                "I bet you don't even know your way back anymore!"
+            ]
+        },
+        "111_0": {
+            "lines": [
+                "Figures."
+            ]
+        }
+    },
+    "11": {
+        "60_0": {
+            "lines": [
+                "Figures,"
+            ]
+        },
+        "60_1": {
+            "lines": [
+                "that I run into some rando."
+            ]
+        }
+    },
+    "20": {
+        "60_0": {
+            "lines": [
+                "Spring still hasn’t arrived yet..."
+            ]
+        },
+        "61_0": {
+            "lines": [
+                "No matter how you look at it, it's weird..."
+            ]
+        },
+        "101_0": {
+            "lines": [
+                "If something seems weird, you should ask a human for help!"
+            ]
+        },
+        "102_h1_0": {
+            "lines": [
+                "Black Cat of Bad Omens",
+                "Chen"
+            ]
+        },
+        "102_0": {
+            "lines": [
+                "But you're not human, right?"
+            ]
+        },
+        "103_0": {
+            "lines": [
+                "Well, I wouldn't be able to help even if you'd asked."
+            ]
+        },
+        "104_0": {
+            "lines": [
+                "On days like this"
+            ]
+        },
+        "105_0": {
+            "lines": [
+                "Cats like you should be sleeping under a kotatsu."
+            ]
+        },
+        "106_0": {
+            "lines": [
+                "Don't listen to rumors like that!"
+            ]
+        },
+        "107_0": {
+            "lines": [
+                "(I didn't know it was just a rumor...)"
+            ]
+        },
+        "108_0": {
+            "lines": [
+                "Besides, what are stray cats supposed to do?"
+            ]
+        },
+        "109_0": {
+            "lines": [
+                "Maybe they should be put to sleep by animal control?"
+            ]
+        },
+        "110_0": {
+            "lines": [
+                "I've heard the Buddha's Pure Land is warm..."
+            ]
+        },
+        "111_0": {
+            "lines": [
+                "A human? Threatening us?"
+            ]
+        },
+        "112_0": {
+            "lines": [
+                "Impossible, impossible, absolutely impossible!",
+                "Someone like you trying to mess with us..."
+            ]
+        },
+        "113_0": {
+            "lines": [
+                "Mind if I give it a shot?"
+            ]
+        }
+    },
+    "21": {
+        "60_0": {
+            "lines": [
+                "Amen~"
+            ]
+        },
+        "60_1": {
+            "lines": [
+                "I'm sure Sukhavati is paradise....",
+                "It must be. \u0014NOTE: Sukhavati, also called the Land of Bliss or Western Pure Land, is a well-known afterlife in East Asian Buddhism."
+            ]
+        }
+    }
+}

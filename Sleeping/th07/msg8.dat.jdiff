@@ -1,0 +1,977 @@
+{
+    "2": {
+        "40_0": {
+            "lines": [
+                "You again?"
+            ]
+        },
+        "120_0": {
+            "lines": [
+                "I'm already so tired today..."
+            ]
+        },
+        "210_0": {
+            "lines": [
+                "And just when I was thinking",
+                "I'd be going to bed soon..."
+            ]
+        },
+        "300_0": {
+            "lines": [
+                "As promised, I have come at night."
+            ]
+        }
+    },
+    "0": {
+        "60_0": {
+            "lines": [
+                "These Stairs seem to be longer than normal."
+            ]
+        },
+        "61_0": {
+            "lines": [
+                "Even more darker....I cannot see anything",
+				"could you please show up Yukari!"
+            ]
+        },
+        "61_1": {
+            "lines": [
+                "Shall I show up, then?"
+            ]
+        },
+        "102_0": {
+            "lines": [
+                "There, I've shown up."
+            ]
+        },
+        "103_0": {
+            "lines": [
+                "Don't you dare fire bullets!"
+            ]
+        },
+        "104_h1_0": {
+            "lines": [
+                "Mastermind Behind the Spiriting Away ",
+                "Yukari Yakumo"
+            ]
+        },
+        "104_0": {
+            "lines": [
+                "Why not my darling?"
+            ]
+        },
+        "105_0": {
+            "lines": [
+                "You know it's very rude to talk about me like that,",
+				"when I'm always close by?"
+            ]
+        },
+        "106_0": {
+            "lines": [
+                "So I reccomend you not being so. Rude to my pets aswell."
+            ]
+        },
+        "107_0": {
+            "lines": [
+                "OH shut it hag! I've been through the worst today and yesterday.",
+				"Just fix the border!"
+            ]
+        },
+        "108_0": {
+            "lines": [
+                "Fix? Who said the border was broken?"
+            ]
+        },
+        "109_0": {
+            "lines": [
+                "But I could look at it."
+            ]
+        },
+        "110_0": {
+            "lines": [
+                "Yeah, are you?"
+            ]
+        },
+        "111_0": {
+            "lines": [
+                "Depends, either way it'll be a fight."
+            ]
+        },
+        "112_0": {
+            "lines": [
+                "Fighting alright let's go--"
+            ]
+        },
+        "113_0": {
+            "lines": [
+                "No... not at all now."
+            ]
+        },
+        "114_0": {
+            "lines": [
+                "Fighting so recklessly will get you killed."
+            ]
+        },
+        "115_0": {
+            "lines": [
+                "Crap...I guess you're right...You even stolen,",
+                "one of my purefication rods."
+            ]
+        },
+        "116_0": {
+            "lines": [
+                "oh, oh, oh you've notice that."
+            ]
+        },
+        "117_0": {
+            "lines": [
+                "No shit, smartass!"
+            ]
+        },
+        "118_0": {
+            "lines": [
+                "After all, I still need that border fixed."
+            ]
+        },
+        "119_0": {
+            "lines": [
+                "Not to mention you are becoming a theif!"
+            ]
+        },
+        "120_0": {
+            "lines": [
+                "So why should I care. Your items are mine."
+            ]
+        },
+        "121_0": {
+            "lines": [
+                "AH?"
+            ]
+        },
+        "122_0": {
+            "lines": [
+                "You didn't think I owned some stuff hmm?"
+            ]
+        },
+        "123_0": {
+            "lines": [
+                "Well the border between anything I can make thin."
+            ]
+        },
+        "124_0": {
+            "lines": [
+                "Like life and death."
+            ]
+        },
+        "125_0": {
+            "lines": [
+                "Trying to scare me huh?"
+            ]
+        },
+        "126_0": {
+            "lines": [
+                "Being scared will not stop me from kicking your butt ",
+                "into gear, let alone the creepy face you're doing."
+            ]
+        },
+        "127_0": {
+            "lines": [
+                "Having a feeling it's not good with that face ",
+                "could be something worse I think?"
+            ]
+        },
+        "128_0": {
+            "lines": [
+                "Really.."
+            ]
+        },
+        "129_0": {
+            "lines": [
+                "Let's see that theory Reimu."
+            ]
+        }
+    },
+    "1": {
+        "60_0": {
+            "lines": [
+                "KA-BOOM!"
+            ]
+        },
+        "61_0": {
+            "lines": [
+                "Ah that hurt Reimu soo meannn..."
+            ]
+        },
+        "62_0": {
+            "lines": [
+                "hag."
+            ]
+        },
+        "63_0": {
+            "lines": [
+                "Anyway could you just look into it please?"
+            ]
+        },
+        "64_0": {
+            "lines": [
+                "Well I guess?"
+            ]
+        },
+        "65_0": {
+            "lines": [
+                "Thank you."
+            ]
+        },
+        "66_0": {
+            "lines": [
+                "Well it seems some interesting folk have crossed."
+            ]
+        },
+        "67_0": {
+            "lines": [
+                "People that shouldn't exist really."
+            ]
+        },
+        "68_0": {
+            "lines": [
+                "And you expect me to know those people?",
+				"Tell me those names!"
+            ]
+        },
+        "69_0": {
+            "lines": [
+                "Well It's alittle more complex than just telling a name of one."
+            ]
+        },
+        "70_0": {
+            "lines": [
+                "It makes my head even hurt."
+            ]
+        },
+        "71_0": {
+            "lines": [
+                "Anything makes your head hurt."
+            ]
+        },
+        "72_0": {
+            "lines": [
+                "But I do want to be payed by now."
+            ]
+        },
+        "73_0": {
+            "lines": [
+                "Oh. Dear I guess you do need some money."
+            ]
+        },
+        "74_0": {
+            "lines": [
+                "Looking at this name...Well this name blocks my vision of",
+				"the other people that crossed."
+            ]
+        },
+        "75_0": {
+            "lines": [
+                "Funny joke."
+            ]
+        },
+        "76_0": {
+            "lines": [
+                "Come on you cannot not make this easy?"
+            ]
+        },
+        "77_0": {
+            "lines": [
+                "Well...It's a code."
+            ]
+        },
+        "78_0": {
+            "lines": [
+                "It's a different language really."
+            ]
+        },
+        "79_0": {
+            "lines": [
+                "Makes me so sleepy."
+            ]
+        },
+        "80_0": {
+            "lines": [
+                "AYE! Don't fall asleep on me!"
+            ]
+        },
+        "81_0": {
+            "lines": [
+                "What a pain."
+            ]
+        },
+        "82_0": {
+            "lines": [
+                "You...hm, pain?"
+            ]
+        },
+        "83_0": {
+            "lines": [
+                "Go home and sleep! Forget the code!",
+				"I'll find the people on my own!!!"
+            ]
+        }
+    },
+    "12": {
+        "40_0": {
+            "lines": [
+                "You again?"
+            ]
+        },
+        "120_0": {
+            "lines": [
+                "I'm already so tired today..."
+            ]
+        },
+        "210_0": {
+            "lines": [
+                "And just when I was thinking",
+                "I'd be going to bed soon..."
+            ]
+        },
+        "300_0": {
+            "lines": [
+                "Yeah, that's the spirit."
+            ]
+        }
+    },
+    "10": {
+        "60_0": {
+            "lines": [
+                "Everything feels like. It's not right."
+            ]
+        },
+        "61_0": {
+            "lines": [
+                "Something's <i$definitely> off."
+            ]
+        },
+        "61_1": {
+            "lines": [
+                "What might you be referring to?"
+            ]
+        },
+        "102_0": {
+            "lines": [
+                "The color of the moon this evening?",
+                "Or perhaps..."
+            ]
+        },
+        "104_0": {
+            "lines": [
+                "Woah! Don't fire bullets, when we are talkin'."
+            ]
+        },
+        "105_0": {
+            "lines": [
+                "But, why in earth do you have Reimu's rod?"
+            ]
+        },
+        "106_0": {
+            "lines": [
+                "Oh."
+            ]
+        },
+        "107_0": {
+            "lines": [
+                "I was keeping it for safe keeping",
+                "and who said it was Reimu's?"
+            ]
+        },
+        "108_0": {
+            "lines": [
+                "Me silly, ",
+                "don't cha think it's abit wrong to steal from a poor person?"
+            ]
+        },
+        "109_0": {
+            "lines": [
+                "Depends."
+            ]
+        },
+        "110_0": {
+            "lines": [
+                "Ofcourse you would say depends."
+            ]
+        },
+        "111_h1_0": {
+            "lines": [
+                "Mastermind of Spiriting Away",
+                "Yukari Yakumo"
+            ]
+        },
+        "111_0": {
+            "lines": [
+                "But it's funny. <i$You>.",
+				"Not wanting me to steal."
+            ]
+        },
+        "112_0": {
+            "lines": [
+                "Well, yeah. Reimu is my friend?"
+            ]
+        },
+        "113_0": {
+            "lines": [
+                "Wow you must respect her alot hmmm?",
+                "Wonder how you will react in seeing Reimu not so well."
+            ]
+        },
+        "114_0": {
+            "lines": [
+                "W-what do you mean?,",
+                "You aren't going to hurt Reimu?"
+            ]
+        },
+        "115_0": {
+            "lines": [
+                "Well. Not just me at this point."
+            ]
+        },
+        "116_0": {
+            "lines": [
+                "<i$Others> have their eyes on her.",
+				"And you."
+            ]
+        },
+        "117_0": {
+            "lines": [
+                "Damn. I guess I'm famous like Reimu!"
+            ]
+        },
+        "118_0": {
+            "lines": [
+                "I don't believe you've realized..."
+            ]
+        },
+        "119_0": {
+            "lines": [
+                "?"
+            ]
+        },
+        "120_0": {
+            "lines": [
+                "Humans cannot see who is real."
+            ]
+        },
+        "121_0": {
+            "lines": [
+                "Very funny really."
+            ]
+        },
+        "122_0": {
+            "lines": [
+                "So?"
+            ]
+        },
+        "123_0": {
+            "lines": [
+                "?"
+            ]
+        },
+        "124_0": {
+            "lines": [
+                "You aren't real right?"
+            ]
+        },
+        "125_0": {
+            "lines": [
+                "Inbetween really."
+            ]
+        },
+        "126_0": {
+            "lines": [
+                "Giving you some clues actually helped you out."
+            ]
+        },
+        "127_0": {
+            "lines": [
+                "Some badass witches need some guides at times."
+            ]
+        },
+        "128_0": {
+            "lines": [
+                "I could guide you somewhere more <i$Private>."
+            ]
+        }
+    },
+    "11": {
+        "60_0": {
+            "lines": [
+                "Oh, I think it's gettin' to be dawn, but—"
+            ]
+        },
+        "61_0": {
+            "lines": [
+                "That'll be enough for me, thank you..."
+            ]
+        },
+        "62_0": {
+            "lines": [
+                "That was nothin'."
+            ]
+        },
+        "63_0": {
+            "lines": [
+                "I've only just come out of hibernation,",
+                "so I'm a little short on stamina."
+            ]
+        },
+        "64_0": {
+            "lines": [
+                "Did ya pack in the honey and stuff beforehand?"
+            ]
+        },
+        "65_0": {
+            "lines": [
+                "People."
+            ]
+        },
+        "66_0": {
+            "lines": [
+                "Ah."
+            ]
+        },
+        "67_0": {
+            "lines": [
+                "Ran's supposed to handle things while I'm asleep, but..."
+            ]
+        },
+        "68_0": {
+            "lines": [
+                "Waking up was something of an unpleasant",
+                "experience this year."
+            ]
+        },
+        "69_0": {
+            "lines": [
+                "Maybe 'cause the winter was so long?"
+            ]
+        },
+        "70_0": {
+            "lines": [
+                "Ah, yes, no wonder I'm short on people."
+            ]
+        },
+        "71_0": {
+            "lines": [
+                "\"Short on people\", huh."
+            ]
+        },
+        "72_0": {
+            "lines": [
+                "…I don’t think you’re usin' that right."
+            ]
+        },
+        "73_0": {
+            "lines": [
+                "If it were me, I'd have simply manipulated",
+                "the boundary between spring and winter."
+            ]
+        },
+        "74_0": {
+            "lines": [
+                "I suppose this kind of delay is inevitable,",
+                "leaving the likes of you in charge of things."
+            ]
+        },
+        "75_0": {
+            "lines": [
+                "You didn't leave us \"in charge\" of anything."
+            ]
+        },
+        "76_0": {
+            "lines": [
+                "And besides, if you force its boundary like that, ",
+                "spring's gonna end up blowin' in on the <i$north> wind.\u0014TL note: An allusion to the forceful methods of the north wind in Aesop's fable \"The North Wind and the Sun\". \"Haru-ichiban\" (春一番), the first strong southerly winds of spring, are said to herald the end of winter in Japan."
+            ]
+        },
+        "77_0": {
+            "lines": [
+                "That's the idea, yes."
+            ]
+        },
+        "78_0": {
+            "lines": [
+                "You'd also wake up while you",
+                "were sleeping (hibernating)."
+            ]
+        },
+        "79_0": {
+            "lines": [
+                "Sleepwalking?"
+            ]
+        },
+        "80_0": {
+            "lines": [
+                "I'll have you know that's another one of my specialties."
+            ]
+        },
+        "81_0": {
+            "lines": [
+                "Specialty?",
+                "Isn't that more like... A disorder?"
+            ]
+        },
+        "82_0": {
+            "lines": [
+                "No, no. Not myself."
+            ]
+        },
+        "83_0": {
+            "lines": [
+                "I make <i$humans> sleepwalk."
+            ]
+        },
+        "84_0": {
+            "lines": [
+                "It's only a matter of messing with their",
+                "boundary between sleep and wakefulness."
+            ]
+        },
+        "85_0": {
+            "lines": [
+                "Aren't you useful."
+            ]
+        },
+        "86_0": {
+            "lines": [
+                "Anyway, isn't it about time dawn broke?"
+            ]
+        },
+        "87_0": {
+            "lines": [
+                "Oh, it's already well to sunset again."
+            ]
+        },
+        "88_0": {
+            "lines": [
+                "Only here is it still night..."
+            ]
+        },
+        "89_0": {
+            "lines": [
+                "Damnit, I'm gonna have bags under",
+                "my eyes from stayin' up."
+            ]
+        },
+        "90_0": {
+            "lines": [
+                "You tricked me!!"
+            ]
+        },
+        "91_0": {
+            "lines": [
+                "Did not."
+            ]
+        }
+    },
+    "22": {
+        "40_0": {
+            "lines": [
+                "You again?"
+            ]
+        },
+        "120_0": {
+            "lines": [
+                "I'm already so tired today..."
+            ]
+        },
+        "210_0": {
+            "lines": [
+                "And just when I was thinking",
+                "I'd be going to bed soon..."
+            ]
+        },
+        "300_0": {
+            "lines": [
+                "I'll let you really rest in peace this time."
+            ]
+        }
+    },
+    "20": {
+        "60_0": {
+            "lines": [
+                "So, is law enforcement around here"
+            ]
+        },
+        "61_0": {
+            "lines": [
+                "always like this?"
+            ]
+        },
+        "61_1": {
+            "lines": [
+                "There's no law in this world."
+            ]
+        },
+        "102_0": {
+            "lines": [
+                "As we can't have a death penalty here, of course."
+            ]
+        },
+        "103_0": {
+            "lines": [
+                "Oh, what about the Yama?"
+            ]
+        },
+        "104_0": {
+            "lines": [
+                "If you were stronger than the Yama,",
+                "you could do what you want."
+            ]
+        },
+        "106_0": {
+            "lines": [
+                "That's the way of this place... no, of all places."
+            ]
+        },
+        "107_0": {
+            "lines": [
+                "Stronger how exactly? Financially?"
+            ]
+        },
+        "108_0": {
+            "lines": [
+                "In cunning."
+            ]
+        },
+        "109_0": {
+            "lines": [
+                "Well, to which cunning person am I speaking?"
+            ]
+        },
+        "110_h1_0": {
+            "lines": [
+                "Mastermind of Spiriting Away",
+                "Yukari Yakumo"
+            ]
+        },
+        "110_0": {
+            "lines": [
+                "I've heard all about you from Ran."
+            ]
+        },
+        "111_0": {
+            "lines": [
+                "Oh, so even I'm famous now."
+            ]
+        },
+        "112_0": {
+            "lines": [
+                "Yes, I've always wanted to meet with someone",
+                "as famous as yourself."
+            ]
+        },
+        "113_0": {
+            "lines": [
+                "So much that it woke you right up, I see."
+            ]
+        },
+        "114_0": {
+            "lines": [
+                "I can't give you an autograph though."
+            ]
+        },
+        "115_0": {
+            "lines": [
+                "That's alright, your handwritten duplicity",
+                "would be sufficient~"
+            ]
+        },
+        "116_0": {
+            "lines": [
+                "...Handwritten?"
+            ]
+        },
+        "117_0": {
+            "lines": [
+                "I don't believe you've realized..."
+            ]
+        },
+        "118_0": {
+            "lines": [
+                "That you're not crafty at all?"
+            ]
+        },
+        "119_0": {
+            "lines": [
+                "...That the borders between the pure land",
+                "and hell are fading."
+            ]
+        },
+        "120_0": {
+            "lines": [
+                "This place has become a lawless land of Oni."
+            ]
+        },
+        "121_0": {
+            "lines": [
+                "Hell is not as scary as Makai."
+            ]
+        },
+        "122_0": {
+            "lines": [
+                "Oni, compared to the devil, are nothing at all."
+            ]
+        },
+        "123_0": {
+            "lines": [
+                "You cannot scurry away;"
+            ]
+        },
+        "124_0": {
+            "lines": [
+                "Beyond here only lies the worst of Hell."
+            ]
+        },
+        "125_0": {
+            "lines": [
+                "It's alright, as long as I have one",
+                "thread of spider's silk,"
+            ]
+        },
+        "126_0": {
+            "lines": [
+                "I can find a way to Heaven."
+            ]
+        },
+        "127_0": {
+            "lines": [
+                "Fufufu."
+            ]
+        },
+        "128_0": {
+            "lines": [
+                "Even when the way through my barrage is thinner..."
+            ]
+        },
+        "129_0": {
+            "lines": [
+                "...and more intricate than any spider's web?"
+            ]
+        }
+    },
+    "21": {
+        "60_0": {
+            "lines": [
+                "Ahh, it's heaven."
+            ]
+        },
+        "61_0": {
+            "lines": [
+                "I never expected anyone to be able to",
+                "pass through such a path..."
+            ]
+        },
+        "62_0": {
+            "lines": [
+                "Spider's silk can capture something far larger",
+                "than a spider itself."
+            ]
+        },
+        "63_0": {
+            "lines": [
+                "Like a butterfly, for example."
+            ]
+        },
+        "64_0": {
+            "lines": [
+                "Ah, it's that. If you see a spider at night,"
+            ]
+        },
+        "65_0": {
+            "lines": [
+                "someone's going to raid your house."
+            ]
+        },
+        "66_0": {
+            "lines": [
+                "Thief? Don't call me that."
+            ]
+        },
+        "67_0": {
+            "lines": [
+                "Well, with this maid uniform,",
+                "it's quite unusual to get into trouble though."
+            ]
+        },
+        "68_0": {
+            "lines": [
+                "Well, at least there's nothing worthwhile in my house."
+            ]
+        },
+        "69_0": {
+            "lines": [
+                "Still worth a lot more than the shrine",
+                "on the same border though."
+            ]
+        },
+        "70_0": {
+            "lines": [
+                "Even if it weren't..."
+            ]
+        },
+        "71_0": {
+            "lines": [
+                "You wouldn't have anything in your house",
+                "if all you ever do is sleep."
+            ]
+        },
+        "72_0": {
+            "lines": [
+                "That's rude.",
+                "My house is full of nice stuff."
+            ]
+        },
+        "73_0": {
+            "lines": [
+                "That's not what you just said."
+            ]
+        },
+        "74_0": {
+            "lines": [
+                "For example, my futon."
+            ]
+        },
+        "75_0": {
+            "lines": [
+                "Nobody's gonna steal that..."
+            ]
+        },
+        "76_0": {
+            "lines": [
+                "and my pillow."
+            ]
+        },
+        "77_0": {
+            "lines": [
+                "Okay, so there's nothing really..."
+            ]
+        },
+        "78_0": {
+            "lines": [
+                "But sometimes things do drift in."
+            ]
+        },
+        "79_0": {
+            "lines": [
+                "...Is there a sea around here?"
+            ]
+        },
+        "80_0": {
+            "lines": [
+                "Like human children, or adults."
+            ]
+        },
+        "81_0": {
+            "lines": [
+                "You'd better return them to where they were."
+            ]
+        }
+    }
+}
